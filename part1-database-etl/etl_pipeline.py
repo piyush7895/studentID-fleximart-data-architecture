@@ -207,3 +207,4 @@ for index, row in sales_df.iterrows():
 
 conn.commit()
 print("Order items inserted successfully!")
+
