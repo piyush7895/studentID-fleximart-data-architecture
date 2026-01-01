@@ -1,0 +1,30 @@
+[
+  {
+    "product_id": "ELEC001",
+    "name": "Samsung Galaxy S21",
+    "category": "Electronics",
+    "price": 49999,
+    "stock": 150,
+    "specs": {
+      "ram": "8GB",
+      "storage": "128GB"
+    },
+    "reviews": [
+      {"user": "U001", "rating": 5, "comment": "Great phone", "date": "2024-01-15"}
+    ]
+  },
+  {
+    "product_id": "ELEC002",
+    "name": "Dell Inspiron Laptop",
+    "category": "Electronics",
+    "price": 65000,
+    "stock": 60,
+    "specs": {
+      "ram": "16GB",
+      "processor": "i7"
+    },
+    "reviews": [
+      {"user": "U002", "rating": 4, "comment": "Good performance", "date": "2024-02-10"}
+    ]
+  }
+]
